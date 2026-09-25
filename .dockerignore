@@ -1,0 +1,14 @@
+.git
+.gitignore
+.agents
+node_modules
+test-results
+tests
+autonomous_builds
+cloud_telegram_agent
+cryptoknights-web
+my_github_repositories
+telegram_agent_bridge
+playwright.config.js
+server.ps1
+*.md

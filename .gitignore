@@ -1,0 +1,10 @@
+node_modules/
+.agents/
+test-results/
+autonomous_builds/
+cloud_telegram_agent/
+cryptoknights-web/
+my_github_repositories/
+telegram_agent_bridge/
+.DS_Store
+Thumbs.db
