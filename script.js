@@ -350,6 +350,20 @@ try {
   if (lenis) {
     lenis.on('scroll', updateScrollspy);
   }
+  document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+    anchor.addEventListener("click", (e) => {
+      const targetId = anchor.getAttribute("href");
+      if (!targetId || targetId === "#") return;
+      const targetEl = document.querySelector(targetId);
+      if (!targetEl) return;
+      e.preventDefault();
+      if (lenis) {
+        lenis.scrollTo(targetEl);
+      } else {
+        targetEl.scrollIntoView({ behavior: "smooth" });
+      }
+    });
+  });
   updateScrollspy();
 } catch (e) {
   console.error("Active links on scroll initialization error:", e);
@@ -799,11 +813,32 @@ document.addEventListener("DOMContentLoaded", () => {
     "vn-music-assistant": { type: "Web App", image: "assets/repo_music.png", desc: "A digital music utility designed to assist with audio playback and frequency analysis." }
   };
 
-  function getInferredVercelUrl(repoName) {
-    let slug = repoName.toLowerCase();
-    slug = slug.replace(/---+/g, '-');
-    slug = slug.replace(/kotha-s-atelier/g, 'kothas-atelier');
-    return `https://${slug}.vercel.app`;
+  const verifiedLiveDeployments = {
+    "Canarytoken": "https://vwww-instagram-puce.vercel.app",
+    "demo-restaurant-frontend": "https://demo-restaurant-frontend.vercel.app",
+    "interior-design": "https://kothas-atelier.vercel.app",
+    "kotha-s-atelier": "https://kotha-s-atelier.vercel.app",
+    "LORVEN": "https://lorven.vercel.app",
+    "REVISO": "https://reviso-tau.vercel.app",
+    "Vishwak-Naidu": "https://vishwak-naidu.vercel.app",
+    "viswak-portfolio": "https://viswak-portfolio.vercel.app"
+  };
+
+  function getVerifiedOrFallbackTarget(repoName, liveVercelMap) {
+    const key = repoName.toLowerCase();
+    if (verifiedLiveDeployments[repoName]) {
+      return { url: verifiedLiveDeployments[repoName], isLive: true };
+    }
+    if (liveVercelMap.has(key)) {
+      const ghUrl = liveVercelMap.get(key);
+      if (ghUrl && !/canarytoken-olive|file-verse-six|noble-pythagoras/i.test(ghUrl)) {
+        return { url: ghUrl, isLive: true };
+      }
+    }
+    return {
+      url: `https://github.com/viswakpullepu/${repoName}`,
+      isLive: false
+    };
   }
 
   function renderVercelDeployments(repos = []) {
@@ -831,16 +866,15 @@ document.addEventListener("DOMContentLoaded", () => {
       const repoConfig = repoDataMap[repoName] || {};
       const cleanName = repoName.replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase());
       const desc = repoConfig.desc || 'Production deployment running on Vercel Edge Network.';
-      const key = repoName.toLowerCase();
 
-      const isLive = liveVercelMap.has(key);
-      const targetUrl = isLive ? liveVercelMap.get(key) : getInferredVercelUrl(repoName);
+      const { url: targetUrl, isLive } = getVerifiedOrFallbackTarget(repoName, liveVercelMap);
       const displayUrl = targetUrl.replace(/^https?:\/\//, '');
 
       const card = document.createElement("a");
       card.href = targetUrl;
       card.target = "_blank";
-      card.className = "vercel-card";
+      card.rel = "noopener noreferrer";
+      card.className = isLive ? "vercel-card" : "vercel-card broken-link";
 
       card.innerHTML = `
         <div>
@@ -849,9 +883,9 @@ document.addEventListener("DOMContentLoaded", () => {
               <svg viewBox="0 0 116 100" fill="#fff" xmlns="http://www.w3.org/2000/svg" style="width: 20px; height: 20px;"><path fill-rule="evenodd" clip-rule="evenodd" d="M57.5 0L115 100H0L57.5 0z"/></svg>
               ${cleanName}
             </h3>
-            <div class="vercel-status">
-              <div class="vercel-status-dot"></div>
-              Live
+            <div class="vercel-status${isLive ? '' : ' manual-review'}">
+              <div class="vercel-status-dot${isLive ? '' : ' manual-review'}"></div>
+              ${isLive ? 'Live' : 'Manual Review'}
             </div>
           </div>
           <p class="vercel-card-desc">${desc}</p>

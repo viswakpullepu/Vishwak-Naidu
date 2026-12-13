@@ -37,18 +37,21 @@ test.describe('Milestone 2: Vercel Deployments & Fallback Link Resolution', () =
     console.log(`Found ${cardData.length} Vercel deployment cards.`);
     expect(cardData.length).toBe(20);
 
-    // Verify each card has proper target and valid Vercel URL
+    // Verify each card has proper target and points either to a verified Vercel URL or GitHub repo
     cardData.forEach(card => {
       expect(card.target).toBe('_blank');
-      expect(card.href).toMatch(/^https:\/\/[a-z0-9-]+\.vercel\.app$/i);
+      expect(card.href).toMatch(/^https:\/\/([a-z0-9-]+\.vercel\.app|github\.com\/viswakpullepu\/[a-zA-Z0-9._-]+)$/i);
     });
 
-    // Check specific inferred URLs formatting
+    // Check verified live URLs and ensure unhosted repos never resolve to fabricated .vercel.app URLs
     const hrefs = cardData.map(c => c.href);
-    expect(hrefs).toContain('https://ngl-clone.vercel.app');
     expect(hrefs).toContain('https://kothas-atelier.vercel.app');
+    expect(hrefs).toContain('https://kotha-s-atelier.vercel.app');
     expect(hrefs).toContain('https://viswak-portfolio.vercel.app');
     expect(hrefs).toContain('https://vishwak-naidu.vercel.app');
+    expect(hrefs).toContain('https://vwww-instagram-puce.vercel.app');
+    expect(hrefs).not.toContain('https://professional-resume.vercel.app');
+    expect(hrefs).not.toContain('https://ngl-clone.vercel.app');
 
     // Verify fallback cards have broken-link class and red border visual indicator
     const fallbackCards = cardData.filter(c => c.hasBrokenLinkClass);
