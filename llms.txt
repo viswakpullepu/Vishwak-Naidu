@@ -1,0 +1,40 @@
+# Vishwak Pullepu
+
+> Official hub for Vishwak Pullepu (Viswak Pullepu / Vishwak Naidu), B.Tech CSE (Cybersecurity) student at CVR College of Engineering, Hyderabad, India.
+
+## Primary Properties
+
+- [Vishwak.tech Portfolio](https://www.vishwak.tech/): Main portfolio, biography, certifications, academics, live applications, and contact hub for Vishwak Pullepu.
+- [HTML Resume](https://www.vishwak.tech/resume.html): Structured resume covering education, cybersecurity tools, AI projects, and hackathon achievements.
+- [3D Architectural Residence Portfolio](https://vishwaknaidu.vercel.app/): Interactive Next.js and React Three Fiber 3D residence portfolio showcasing flagship systems engineering work.
+- [GitHub Profile (@viswakpullepu)](https://github.com/viswakpullepu): Public source repositories across cybersecurity, reinforcement learning, AI agents, and full-stack web apps.
+- [Creative Developer Archive](https://viswak-portfolio.vercel.app/): Earlier interactive web portfolio published under Vishwak Naidu.
+
+## Flagship Projects
+
+- [ThreatLens](https://threatlens-sage.vercel.app): Real-time email threat detection, MIME header forensics, and MITRE ATT&CK triage (SIH Internal Hackathon Winner).
+- [MailJury](https://wise-bell.vercel.app): Multi-agent adversarial email risk courtroom using prosecutor, defender, and judge agents.
+- [Canarytoken Intrusion Trap](https://vwww-instagram-puce.vercel.app): Deception engineering pipeline planting decoy credentials for breach detection and IP forensics.
+- [FileVerze](https://fileverze.vercel.app): Client-side WebAssembly file conversion and privacy utility suite running locally in the browser.
+- [Sudarshan AI](https://sudarshan-ai-one.vercel.app): Cryptocurrency attribution and on-chain laundering analysis platform (SIH26182 prototype).
+- [Praetor Cyber](https://praetor-cyber.vercel.app): Tactical cybersecurity learning portal with interactive offensive and defensive exercises.
+- [BOUU Music Player](https://bouu-gamma.vercel.app): High-fidelity Web Audio DSP music player with FFmpeg decoding and real-time spectrum visualization.
+- [CryptoKnights CVRCE](https://cryptoknights-base.vercel.app): Student cybersecurity club web platform for CVR College of Engineering.
+- [ShinForTheWin (GitHub)](https://github.com/viswakpullepu/ShinForTheWin): Rank #1 Deep Q-Network reinforcement learning bot for the CSES NITW Technozion '26 Arcade Hackathon.
+
+## Key Facts
+
+- Full Name: Vishwak Pullepu
+- Name Variants: Viswak Pullepu, Vishwak Naidu, Vishwak Naidu Pullepu, viswakpullepu
+- Note: Distinct from Telugu film actor Vishwak Sen.
+- Education: B.Tech CSE (Cybersecurity), CVR College of Engineering, Hyderabad (2025-2029); Intermediate (MPC), Sri Chaitanya Junior College (2023-2025).
+- Location: Hyderabad, Telangana, India.
+- Focus Areas: Cybersecurity, autonomous AI agents, email forensics, reinforcement learning, full-stack web development, Three.js.
+
+## Contact
+
+- Website: https://www.vishwak.tech/
+- Email: viswakpullepu1@gmail.com
+- GitHub: https://github.com/viswakpullepu
+- LinkedIn: https://www.linkedin.com/in/vishwakpullepu/
+- Instagram: https://www.instagram.com/vishwak_pullepu/
