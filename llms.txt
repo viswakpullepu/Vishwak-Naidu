@@ -12,10 +12,12 @@
 
 ## Flagship Projects
 
-- [ThreatLens](https://threatlens-sage.vercel.app): Real-time email threat detection, MIME header forensics, and MITRE ATT&CK triage (SIH Internal Hackathon Winner).
+- [ThreatLens](https://threatlens-gen.vercel.app/): Real-time email threat detection, MIME header forensics, and MITRE ATT&CK triage (SIH Internal Hackathon Winner).
 - [MailJury](https://wise-bell.vercel.app): Multi-agent adversarial email risk courtroom using prosecutor, defender, and judge agents.
-- [Canarytoken Intrusion Trap](https://vwww-instagram-puce.vercel.app): Deception engineering pipeline planting decoy credentials for breach detection and IP forensics.
+- [Canarytoken Intrusion Trap](https://canarytoken.vercel.app/): Deception engineering pipeline planting decoy credentials for breach detection and IP forensics.
 - [FileVerze](https://fileverze.vercel.app): Client-side WebAssembly file conversion and privacy utility suite running locally in the browser.
+- [Real Magic 3D Concept](https://reddietcoke.vercel.app/): Unofficial interactive 3D WebGL beverage can showcase.
+- [Galaxy S25 Ultra Concept](https://samsungs25.vercel.app/): Unofficial interactive product showcase and frontend motion concept.
 - [Sudarshan AI](https://sudarshan-ai-one.vercel.app): Cryptocurrency attribution and on-chain laundering analysis platform (SIH26182 prototype).
 - [Praetor Cyber](https://praetor-cyber.vercel.app): Tactical cybersecurity learning portal with interactive offensive and defensive exercises.
 - [BOUU Music Player](https://bouu-gamma.vercel.app): High-fidelity Web Audio DSP music player with FFmpeg decoding and real-time spectrum visualization.
