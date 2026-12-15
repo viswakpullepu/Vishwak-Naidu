@@ -5,10 +5,19 @@
 ## Primary Properties
 
 - [Vishwak.tech Portfolio](https://www.vishwak.tech/): Main portfolio, biography, certifications, academics, live applications, and contact hub for Vishwak Pullepu.
+- [About Vishwak Pullepu](https://www.vishwak.tech/about.html): Canonical entity profile, disambiguation, education, awards, and verified links.
 - [HTML Resume](https://www.vishwak.tech/resume.html): Structured resume covering education, cybersecurity tools, AI projects, and hackathon achievements.
+- [Extended Reference (llms-full.txt)](https://www.vishwak.tech/llms-full.txt): Detailed project metrics, case studies, and entity facts.
 - [3D Architectural Residence Portfolio](https://vishwaknaidu.vercel.app/): Interactive Next.js and React Three Fiber 3D residence portfolio showcasing flagship systems engineering work.
 - [GitHub Profile (@viswakpullepu)](https://github.com/viswakpullepu): Public source repositories across cybersecurity, reinforcement learning, AI agents, and full-stack web apps.
 - [Creative Developer Archive](https://viswak-portfolio.vercel.app/): Earlier interactive web portfolio published under Vishwak Naidu.
+
+## Engineering Case Studies
+
+- [ThreatLens AI Case Study](https://www.vishwak.tech/projects/threatlens.html): Sub-2-second email forensics and MITRE ATT&CK triage (SIH Internal Hackathon Winner).
+- [ShinForTheWin Case Study](https://www.vishwak.tech/projects/shinforthewin.html): Pure-Python DQN + Bayesian shell-counter ranked #1 at CSES NITW Technozion '26.
+- [MailJury Case Study](https://www.vishwak.tech/projects/mailjury.html): Adversarial multi-agent email risk courtroom.
+- [FileVerze Case Study](https://www.vishwak.tech/projects/fileverze.html): Zero-upload client-side WebAssembly file toolkit (57 sitemap routes).
 
 ## Flagship Projects
 

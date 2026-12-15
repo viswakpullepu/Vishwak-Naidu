@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShinForTheWin Case Study — #1 RL Bot by Vishwak Pullepu (CSES NITW)</title>
+  <meta name="description" content="How Vishwak Pullepu engineered ShinForTheWin, a pure-Python Deep Q-Network and Bayesian shell-counting agent that ranked #1 at the CSES NIT Warangal Technozion '26 Arcade RL Hackathon." />
+  <meta name="author" content="Vishwak Pullepu" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="canonical" href="https://www.vishwak.tech/projects/shinforthewin.html" />
+  <link rel="icon" type="image/png" href="../assets/avatar.png" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="ShinForTheWin — #1 RL Bot at CSES NITW | Vishwak Pullepu" />
+  <meta property="og:description" content="Pure-Python MLP (18 -> 48 -> 24 -> 7) DQN + exact Bayesian shell-counting bot achieving a 42.50% win rate across 120 tournament permutations." />
+  <meta property="og:url" content="https://www.vishwak.tech/projects/shinforthewin.html" />
+  <meta property="og:image" content="https://www.vishwak.tech/assets/profile.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ShinForTheWin Case Study — Vishwak Pullepu" />
+  <meta name="twitter:description" content="Rank #1 Deep Q-Network RL agent at CSES NITW Technozion '26 Arcade Hackathon." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../pages.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": "https://www.vishwak.tech/projects/shinforthewin.html#article",
+        "headline": "ShinForTheWin: Pure-Python DQN & Bayesian Inference Agent Ranked #1 at CSES NITW",
+        "description": "Engineering breakdown of ShinForTheWin, a zero-dependency reinforcement learning bot created by Vishwak Pullepu for the CSES NIT Warangal Technozion '26 Arcade RL Hackathon.",
+        "author": { "@id": "https://www.vishwak.tech/#person", "@type": "Person", "name": "Vishwak Pullepu", "url": "https://www.vishwak.tech/" },
+        "publisher": { "@id": "https://www.vishwak.tech/#person" },
+        "datePublished": "2026-12-15",
+        "dateModified": "2026-12-15",
+        "mainEntityOfPage": "https://www.vishwak.tech/projects/shinforthewin.html",
+        "about": {
+          "@type": "SoftwareSourceCode",
+          "name": "ShinForTheWin",
+          "codeRepository": "https://github.com/viswakpullepu/ShinForTheWin",
+          "programmingLanguage": "Python"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.vishwak.tech/" },
+          { "@type": "ListItem", "position": 2, "name": "ShinForTheWin", "item": "https://www.vishwak.tech/projects/shinforthewin.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <nav class="site-nav" aria-label="Primary">
+    <div class="site-nav-inner">
+      <a class="brand" href="/"><span>VN |</span> Vishwak Pullepu</a>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/resume.html">Resume</a>
+        <a href="/projects/threatlens.html">ThreatLens</a>
+        <a href="/projects/shinforthewin.html" aria-current="page">ShinForTheWin</a>
+        <a href="/projects/mailjury.html">MailJury</a>
+        <a href="/projects/fileverze.html">FileVerze</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="breadcrumb"><a href="/">Home</a> / <a href="/about.html">Projects</a> / ShinForTheWin</div>
+    <span class="eyebrow">Rank #1 // CSES NITW Technozion '26</span>
+    <h1>ShinForTheWin: Pure-Python DQN &amp; Bayesian Shell-Counter</h1>
+    <p class="lead">
+      <strong>ShinForTheWin</strong> is a tournament-winning Buckshot Roulette reinforcement learning bot built by <a href="/about.html">Vishwak Pullepu</a> for the CSES NIT Warangal Technozion '26 Arcade RL Hackathon. Running purely on Python's standard library with under 1 millisecond per decision, it ranked <strong>#1</strong> across 120 2-to-4 player tournament permutations with a <strong>42.50% win rate</strong> and <strong>+0.3500 average points</strong>.
+    </p>
+
+    <div class="grid-2">
+      <div class="card">
+        <div class="stat">42.50%</div>
+        <div class="stat-label">Tournament win rate across 120 2-to-4 player permutations (+0.3500 avg pts)</div>
+      </div>
+      <div class="card">
+        <div class="stat">87.0%</div>
+        <div class="stat-label">1v1 win rate against the baseline <code>random_bot</code></div>
+      </div>
+    </div>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://github.com/viswakpullepu/ShinForTheWin" target="_blank" rel="noopener noreferrer">View Source on GitHub</a>
+      <a class="btn" href="/about.html">About Vishwak Pullepu</a>
+    </div>
+
+    <h2>Why Combine Bayesian Inference with a Deep Q-Network?</h2>
+    <p>
+      Buckshot Roulette is a partial-information game where players observe shell counts, items, and turn history without knowing the hidden chamber order. A naive neural network wastes training capacity rediscovering basic probability updates, while hard-coded heuristics struggle to price multi-step upgrade synergies. Combining exact Bayesian belief tracking with a compact DQN lets the policy operate on calibrated live-vs-blank probabilities from turn one.
+    </p>
+
+    <h2>Architecture Overview</h2>
+    <ol>
+      <li><strong>Exact Bayesian Shell-Counter:</strong> Tracks remaining live and blank shells strictly from legal <code>play_observation</code> inputs (no access to hidden <code>GameState</code>), updating posterior chamber odds after every fired shell or revealed clue.</li>
+      <li><strong>Compact MLP DQN (18 → 48 → 24 → 7):</strong> Encodes chamber probabilities, player health, upgrade inventory, and opponent states into an 18-dimensional feature vector mapped through a lightweight multilayer perceptron.</li>
+      <li><strong>Hierarchical Action-Masking:</strong> Masks illegal moves and dominates strictly suboptimal self-harm branches so evaluation remains fast and reliable under adversarial opponents.</li>
+      <li><strong>Zero-Dependency Stdlib Runtime:</strong> Executes forward passes in pure Python without PyTorch or NumPy overhead, staying under 1 ms per decision inside sandboxed tournament runners.</li>
+    </ol>
+
+    <h2>Related Work</h2>
+    <p>
+      Read how Vishwak Pullepu applies multi-agent AI reasoning to cybersecurity in <a href="/projects/mailjury.html">MailJury</a> or visit <a href="/projects/threatlens.html">ThreatLens AI</a>.
+    </p>
+  </main>
+
+  <footer class="page-footer">
+    <div class="page-footer-inner">
+      <span>&copy; 2026 Vishwak Pullepu (Vishwak Naidu)</span>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/resume.html">Resume</a>
+        <a href="/projects/threatlens.html">ThreatLens</a>
+        <a href="/projects/mailjury.html">MailJury</a>
+        <a href="/projects/fileverze.html">FileVerze</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MailJury Case Study — Multi-Agent Email Security by Vishwak Pullepu</title>
+  <meta name="description" content="Engineering case study of MailJury, an adversarial multi-agent email risk courtroom built by Vishwak Pullepu where prosecutor, defender, and judge agents evaluate phishing and BEC threats." />
+  <meta name="author" content="Vishwak Pullepu" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="canonical" href="https://www.vishwak.tech/projects/mailjury.html" />
+  <link rel="icon" type="image/png" href="../assets/avatar.png" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="MailJury Case Study — Multi-Agent Email Security | Vishwak Pullepu" />
+  <meta property="og:description" content="Prosecutor, defender, and judge AI agents deliberating email payloads, headers, and social engineering risk." />
+  <meta property="og:url" content="https://www.vishwak.tech/projects/mailjury.html" />
+  <meta property="og:image" content="https://www.vishwak.tech/assets/profile.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="MailJury Case Study — Vishwak Pullepu" />
+  <meta name="twitter:description" content="Adversarial multi-agent email risk courtroom built by Vishwak Pullepu." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../pages.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": "https://www.vishwak.tech/projects/mailjury.html#article",
+        "headline": "MailJury: Designing an Adversarial Multi-Agent Email Risk Courtroom",
+        "description": "Engineering case study of MailJury, a multi-agent email risk arbitration system created by Vishwak Pullepu.",
+        "author": { "@id": "https://www.vishwak.tech/#person", "@type": "Person", "name": "Vishwak Pullepu", "url": "https://www.vishwak.tech/" },
+        "publisher": { "@id": "https://www.vishwak.tech/#person" },
+        "datePublished": "2026-12-15",
+        "dateModified": "2026-12-15",
+        "mainEntityOfPage": "https://www.vishwak.tech/projects/mailjury.html",
+        "about": {
+          "@type": "SoftwareApplication",
+          "name": "MailJury",
+          "url": "https://wise-bell.vercel.app/",
+          "applicationCategory": "SecurityApplication",
+          "codeRepository": "https://github.com/viswakpullepu/mailjury"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.vishwak.tech/" },
+          { "@type": "ListItem", "position": 2, "name": "MailJury", "item": "https://www.vishwak.tech/projects/mailjury.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <nav class="site-nav" aria-label="Primary">
+    <div class="site-nav-inner">
+      <a class="brand" href="/"><span>VN |</span> Vishwak Pullepu</a>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/resume.html">Resume</a>
+        <a href="/projects/threatlens.html">ThreatLens</a>
+        <a href="/projects/shinforthewin.html">ShinForTheWin</a>
+        <a href="/projects/mailjury.html" aria-current="page">MailJury</a>
+        <a href="/projects/fileverze.html">FileVerze</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="breadcrumb"><a href="/">Home</a> / <a href="/about.html">Projects</a> / MailJury</div>
+    <span class="eyebrow">Multi-Agent AI Security</span>
+    <h1>MailJury: Adversarial Multi-Agent Email Risk Courtroom</h1>
+    <p class="lead">
+      <strong>MailJury</strong> is an adversarial multi-agent email forensics system built by <a href="/about.html">Vishwak Pullepu</a> to reduce single-model phishing blind spots. Instead of trusting one LLM classification score, MailJury separates prosecution, defense, and judicial arbitration into distinct agent roles that debate inbound email payloads, headers, and social engineering cues into a typed verdict schema.
+    </p>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://wise-bell.vercel.app/" target="_blank" rel="noopener noreferrer">Open Live App</a>
+      <a class="btn" href="https://github.com/viswakpullepu/mailjury" target="_blank" rel="noopener noreferrer">View Source on GitHub</a>
+    </div>
+
+    <h2>Why Use Multi-Agent Debate for Email Security?</h2>
+    <p>
+      Single-prompt classifiers often over-flag legitimate urgent messages or miss polished business email compromise (BEC) lures written without obvious malware links. Separating evidence gathering from adversarial critique forces the system to cite concrete header mismatches, authentication failures, or benign explanations before assigning final risk.
+    </p>
+
+    <h2>How Does the Courtroom Protocol Work?</h2>
+    <ol>
+      <li><strong>Evidence Extraction:</strong> Inbound email payloads, sender domains, headers, and links are parsed into structured forensic evidence items alongside geolocation telemetry.</li>
+      <li><strong>Prosecutor Agent:</strong> Builds the strongest case for phishing, spoofing, or BEC intent using concrete header and language anomalies.</li>
+      <li><strong>Defender Agent:</strong> Tests benign explanations and checks whether authentication signals or expected business context contradict false-positive claims.</li>
+      <li><strong>Judge Agent &amp; Typed Verdict:</strong> Evaluates cited arguments from both sides and emits a structured verdict schema suitable for automated inbox triage workflows.</li>
+    </ol>
+
+    <h2>Related Security Projects</h2>
+    <p>
+      See <a href="/projects/threatlens.html">ThreatLens AI</a> for single-pass sub-2-second SOC triage, or explore <a href="/about.html">Vishwak Pullepu's full project index</a>.
+    </p>
+  </main>
+
+  <footer class="page-footer">
+    <div class="page-footer-inner">
+      <span>&copy; 2026 Vishwak Pullepu (Vishwak Naidu)</span>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/resume.html">Resume</a>
+        <a href="/projects/threatlens.html">ThreatLens</a>
+        <a href="/projects/shinforthewin.html">ShinForTheWin</a>
+        <a href="/projects/fileverze.html">FileVerze</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

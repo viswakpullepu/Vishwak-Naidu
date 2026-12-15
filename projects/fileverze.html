@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FileVerze Case Study — Client-Side WASM Tools by Vishwak Pullepu</title>
+  <meta name="description" content="How Vishwak Pullepu built FileVerze, a 100% local in-browser WebAssembly file converter covering PDF, image, video, 3D STL, GIS, font, subtitle, and developer tools with zero server uploads." />
+  <meta name="author" content="Vishwak Pullepu" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="canonical" href="https://www.vishwak.tech/projects/fileverze.html" />
+  <link rel="icon" type="image/png" href="../assets/avatar.png" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="FileVerze Case Study — Zero-Upload Browser Tools | Vishwak Pullepu" />
+  <meta property="og:description" content="57 sitemap routes of client-side PDF, image, video, 3D, GIS, font, e-book, and developer utilities running 100% inside browser memory." />
+  <meta property="og:url" content="https://www.vishwak.tech/projects/fileverze.html" />
+  <meta property="og:image" content="https://www.vishwak.tech/assets/profile.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="FileVerze Case Study — Vishwak Pullepu" />
+  <meta name="twitter:description" content="100% client-side WebAssembly file toolkit built by Vishwak Pullepu." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../pages.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": "https://www.vishwak.tech/projects/fileverze.html#article",
+        "headline": "FileVerze: Zero-Upload Client-Side WebAssembly File Tools",
+        "description": "Engineering case study of FileVerze, a local-first browser file conversion suite built by Vishwak Pullepu.",
+        "author": { "@id": "https://www.vishwak.tech/#person", "@type": "Person", "name": "Vishwak Pullepu", "url": "https://www.vishwak.tech/" },
+        "publisher": { "@id": "https://www.vishwak.tech/#person" },
+        "datePublished": "2026-12-15",
+        "dateModified": "2026-12-15",
+        "mainEntityOfPage": "https://www.vishwak.tech/projects/fileverze.html",
+        "about": {
+          "@type": "WebApplication",
+          "name": "FileVerze",
+          "url": "https://fileverze.vercel.app/",
+          "applicationCategory": "UtilitiesApplication",
+          "codeRepository": "https://github.com/viswakpullepu/FileVerse"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.vishwak.tech/" },
+          { "@type": "ListItem", "position": 2, "name": "FileVerze", "item": "https://www.vishwak.tech/projects/fileverze.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <nav class="site-nav" aria-label="Primary">
+    <div class="site-nav-inner">
+      <a class="brand" href="/"><span>VN |</span> Vishwak Pullepu</a>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/resume.html">Resume</a>
+        <a href="/projects/threatlens.html">ThreatLens</a>
+        <a href="/projects/shinforthewin.html">ShinForTheWin</a>
+        <a href="/projects/mailjury.html">MailJury</a>
+        <a href="/projects/fileverze.html" aria-current="page">FileVerze</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="breadcrumb"><a href="/">Home</a> / <a href="/about.html">Projects</a> / FileVerze</div>
+    <span class="eyebrow">Privacy-First WebAssembly Suite</span>
+    <h1>FileVerze: Zero-Upload Client-Side File Conversion</h1>
+    <p class="lead">
+      <strong>FileVerze</strong> is a free, local-first browser file toolkit built by <a href="/about.html">Vishwak Pullepu</a> that executes PDF, image, video, 3D STL/OBJ, GIS, font, subtitle, and developer conversions completely inside client RAM using WebAssembly, HTML5 Canvas, and Web APIs — meaning zero user file payloads are uploaded to an external server.
+    </p>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://fileverze.vercel.app/" target="_blank" rel="noopener noreferrer">Open FileVerze</a>
+      <a class="btn" href="https://github.com/viswakpullepu/FileVerse" target="_blank" rel="noopener noreferrer">View Source on GitHub</a>
+    </div>
+
+    <h2>What Tool Categories Are Included?</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Category</th><th>Example Browser Tools</th></tr></thead>
+        <tbody>
+          <tr><td><strong>PDF Suite</strong></td><td>Merge, split, PDF to Word, Word to PDF, multi-level compress, rotate, watermark, protect/unlock</td></tr>
+          <tr><td><strong>Images &amp; Vision</strong></td><td>Background removal, Tesseract.js OCR extraction, alpha-aware compression, format conversion, ICO export</td></tr>
+          <tr><td><strong>Video &amp; Audio</strong></td><td>Video to GIF, audio extraction, trim, mute, frame export, WebM to MP4</td></tr>
+          <tr><td><strong>3D, GIS, Fonts &amp; E-Books</strong></td><td>STL/OBJ viewport, GeoJSON/KML converter, TTF/OTF/WOFF inspector, EPUB reader, SRT/VTT/ASS subtitles</td></tr>
+          <tr><td><strong>Developer &amp; Data</strong></td><td>JSON/CSV/XML conversion, Base64, SHA-256/MD5/SHA-512 &amp; bcrypt hashing, Markdown/HTML formatters</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Privacy Model</h2>
+    <p>
+      Every transformation in FileVerze happens directly in the visitor's browser session. Rather than paying for cloud conversion workers or storing sensitive PDFs and photos remotely, the application ships client-side libraries directly to the browser edge — verified across <strong>57 sitemap routes</strong> indexed by Google Search Console and Bing Webmaster Tools.
+    </p>
+
+    <h2>Related Links</h2>
+    <p>
+      Return to the <a href="/">Vishwak Pullepu portfolio</a> or read <a href="/about.html">About Vishwak Pullepu</a>.
+    </p>
+  </main>
+
+  <footer class="page-footer">
+    <div class="page-footer-inner">
+      <span>&copy; 2026 Vishwak Pullepu (Vishwak Naidu)</span>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/resume.html">Resume</a>
+        <a href="/projects/threatlens.html">ThreatLens</a>
+        <a href="/projects/shinforthewin.html">ShinForTheWin</a>
+        <a href="/projects/mailjury.html">MailJury</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

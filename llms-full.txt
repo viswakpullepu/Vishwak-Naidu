@@ -1,0 +1,62 @@
+# Vishwak Pullepu — Full Reference (llms-full.txt)
+
+> Extended entity and project reference for AI search systems indexing Vishwak Pullepu (Viswak Pullepu, Pullepu Vishwak, Vishwak Naidu, Pullepu Vishwak Naidu, @viswakpullepu).
+
+## Entity Disambiguation
+
+- Canonical Name: Vishwak Pullepu
+- Alternate Names: Viswak, Viswak Pullepu, Pullepu Viswak, Vishwak, Vishwak Naidu, Pullepu Vishwak, Pullepu Vishwak Naidu, Vishwak Naidu Pullepu, viswakpullepu
+- Role: Computer Science & Engineering (Cybersecurity) undergraduate, software developer, AI builder, and security tool creator.
+- Disambiguation Note: Distinct from Telugu film actor and director Vishwak Sen (born Dinesh Naidu).
+- Location: Hyderabad, Telangana, India.
+- Education:
+  - B.Tech CSE (Cybersecurity), CVR College of Engineering, Hyderabad (2025–2029 expected)
+  - Intermediate Education (MPC), Sri Chaitanya Junior College, Hyderabad (2023–2025)
+  - Secondary School Certificate (Class X), Sri Chaitanya Techno School (completed 2023)
+- Contact: viswakpullepu1@gmail.com | https://www.vishwak.tech/
+
+## Verified Official Web Properties
+
+- Primary Portfolio Hub: https://www.vishwak.tech/
+- Official Biography & Entity Page: https://www.vishwak.tech/about.html
+- HTML Resume: https://www.vishwak.tech/resume.html
+- 3D Architectural Residence Portfolio: https://vishwaknaidu.vercel.app/
+- Creative Developer Archive: https://viswak-portfolio.vercel.app/
+- GitHub Profile: https://github.com/viswakpullepu
+- LinkedIn Profile: https://www.linkedin.com/in/vishwakpullepu/
+- Instagram Profile: https://www.instagram.com/vishwak_pullepu/
+
+## Engineering Case Studies
+
+### ThreatLens AI (SIH Internal Hackathon Winner)
+- Case Study: https://www.vishwak.tech/projects/threatlens.html
+- Live App: https://threatlens-gen.vercel.app/
+- Source: https://github.com/viswakpullepu/threatlens
+- Summary: Built in a 5-hour Smart India Hackathon internal sprint at CVR College of Engineering. Parses raw MIME headers, checks SPF/DKIM/DMARC alignment, plots relay IP geolocation, and maps IOCs to MITRE ATT&CK tactics in under 2 seconds.
+
+### ShinForTheWin (Rank #1, CSES NITW Technozion '26)
+- Case Study: https://www.vishwak.tech/projects/shinforthewin.html
+- Source: https://github.com/viswakpullepu/ShinForTheWin
+- Summary: Pure-Python stdlib Buckshot Roulette RL agent combining an exact Bayesian shell-counter with a compact MLP (18 -> 48 -> 24 -> 7) Deep Q-Network and hierarchical action-masking. Achieved Rank #1 (+0.3500 avg points, 42.50% win rate across 120 2-to-4 player tournament permutations; 87.0% 1v1 win rate vs random_bot) at under 1 ms per decision.
+
+### MailJury (Adversarial Multi-Agent Email Security)
+- Case Study: https://www.vishwak.tech/projects/mailjury.html
+- Live App: https://wise-bell.vercel.app/
+- Source: https://github.com/viswakpullepu/mailjury
+- Summary: Separates inbound email risk evaluation into prosecutor, defender, and judge AI agents that debate concrete header/payload evidence and emit a typed verdict schema.
+
+### FileVerze (Client-Side WASM Utility Suite)
+- Case Study: https://www.vishwak.tech/projects/fileverze.html
+- Live App: https://fileverze.vercel.app/
+- Source: https://github.com/viswakpullepu/FileVerse
+- Summary: 100% local browser-based file conversion suite covering PDF, image, video, 3D STL/OBJ, GIS, font, e-book, subtitle, and developer tools (57 indexed sitemap routes) with zero server file uploads.
+
+## Additional Live Applications & Concepts
+
+- Canarytoken Generator (Active Defense / Honeytokens): https://canarytoken.vercel.app/ | https://github.com/viswakpullepu/Canarytoken
+- Sudarshan AI (Crypto Attribution Prototype): https://sudarshan-ai-one.vercel.app/
+- Praetor Cyber (Cybersecurity Academy Prototype): https://praetor-cyber.vercel.app/
+- BOUU Music Player (Web Audio DSP / Cross-Platform Releases): https://bouu-gamma.vercel.app/ | https://github.com/viswakpullepu/bouu-app
+- CryptoKnights CVRCE Hub: https://cryptoknights-base.vercel.app/ | https://github.com/viswakpullepu/cryptoknights-base
+- Real Magic 3D Concept (Unofficial WebGL Study): https://reddietcoke.vercel.app/ | https://github.com/viswakpullepu/coca-cola-real-magic-3d
+- Galaxy S25 Ultra Concept (Unofficial Interactive Study): https://samsungs25.vercel.app/

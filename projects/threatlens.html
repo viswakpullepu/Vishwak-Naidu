@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ThreatLens AI Case Study — Vishwak Pullepu (SIH Hackathon Winner)</title>
+  <meta name="description" content="How Vishwak Pullepu built ThreatLens AI in a 5-hour Smart India Hackathon sprint at CVR College of Engineering for real-time MIME email forensics, SPF/DKIM/DMARC checks, and MITRE ATT&amp;CK triage." />
+  <meta name="author" content="Vishwak Pullepu" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="canonical" href="https://www.vishwak.tech/projects/threatlens.html" />
+  <link rel="icon" type="image/png" href="../assets/avatar.png" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="ThreatLens AI Case Study — Vishwak Pullepu" />
+  <meta property="og:description" content="Real-time email threat detection, MIME forensics, geolocation radar, and MITRE ATT&amp;CK mapping built in 5 hours at CVR College of Engineering." />
+  <meta property="og:url" content="https://www.vishwak.tech/projects/threatlens.html" />
+  <meta property="og:image" content="https://www.vishwak.tech/assets/profile.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ThreatLens AI Case Study — Vishwak Pullepu" />
+  <meta name="twitter:description" content="5-hour SIH Internal Hackathon winning email forensics tool built by Vishwak Pullepu." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../pages.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "@id": "https://www.vishwak.tech/projects/threatlens.html#article",
+        "headline": "ThreatLens AI: Building a Sub-2-Second Email Forensics & MITRE ATT&CK Triage Tool",
+        "description": "Engineering case study of ThreatLens AI, built by Vishwak Pullepu during the 5-hour Smart India Hackathon internal sprint at CVR College of Engineering.",
+        "author": { "@id": "https://www.vishwak.tech/#person", "@type": "Person", "name": "Vishwak Pullepu", "url": "https://www.vishwak.tech/" },
+        "publisher": { "@id": "https://www.vishwak.tech/#person" },
+        "datePublished": "2026-12-15",
+        "dateModified": "2026-12-15",
+        "mainEntityOfPage": "https://www.vishwak.tech/projects/threatlens.html",
+        "about": {
+          "@type": "SoftwareApplication",
+          "name": "ThreatLens AI",
+          "url": "https://threatlens-gen.vercel.app/",
+          "applicationCategory": "SecurityApplication",
+          "codeRepository": "https://github.com/viswakpullepu/threatlens"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.vishwak.tech/" },
+          { "@type": "ListItem", "position": 2, "name": "ThreatLens AI", "item": "https://www.vishwak.tech/projects/threatlens.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <nav class="site-nav" aria-label="Primary">
+    <div class="site-nav-inner">
+      <a class="brand" href="/"><span>VN |</span> Vishwak Pullepu</a>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/resume.html">Resume</a>
+        <a href="/projects/threatlens.html" aria-current="page">ThreatLens</a>
+        <a href="/projects/shinforthewin.html">ShinForTheWin</a>
+        <a href="/projects/mailjury.html">MailJury</a>
+        <a href="/projects/fileverze.html">FileVerze</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="breadcrumb"><a href="/">Home</a> / <a href="/about.html">Projects</a> / ThreatLens AI</div>
+    <span class="eyebrow">SIH Internal Hackathon Winner</span>
+    <h1>ThreatLens AI: Real-Time Email Forensics &amp; MITRE ATT&amp;CK Triage</h1>
+    <p class="lead">
+      <strong>ThreatLens AI</strong> is an automated email forensics and phishing triage web application built by <a href="/about.html">Vishwak Pullepu</a> during a 5-hour Smart India Hackathon (SIH) internal sprint at CVR College of Engineering, Hyderabad. It parses raw MIME headers, evaluates SPF/DKIM/DMARC authentication alignment, plots origin IP geolocation, and maps suspicious indicators to MITRE ATT&amp;CK tactics in under 2 seconds.
+    </p>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://threatlens-gen.vercel.app/" target="_blank" rel="noopener noreferrer">Open Live App</a>
+      <a class="btn" href="https://github.com/viswakpullepu/threatlens" target="_blank" rel="noopener noreferrer">View Source on GitHub</a>
+    </div>
+
+    <h2>What Problem Does ThreatLens Solve?</h2>
+    <p>
+      Manual email triage forces Security Operations Center (SOC) analysts to inspect long <code>Received:</code> header chains, run separate DNS lookups for SPF, DKIM, and DMARC policies, extract URLs or IP indicators, and document attack techniques across several disconnected tabs. ThreatLens consolidates those checks into a single browser-accessible analysis workflow.
+    </p>
+
+    <h2>How Does the Triage Pipeline Work?</h2>
+    <ol>
+      <li><strong>MIME Header Parsing:</strong> ThreatLens ingests raw email headers, extracts sender envelopes, reply-to mismatches, and hop-by-hop relay paths.</li>
+      <li><strong>Authentication &amp; Spoof Scoring:</strong> The engine validates SPF, DKIM, and DMARC alignment signals and flags display-name spoofing or anomalous return paths.</li>
+      <li><strong>Origin Geolocation Radar:</strong> Extracted public relay IP addresses are plotted geographically to help analysts spot unexpected routing jumps.</li>
+      <li><strong>MITRE ATT&amp;CK Mapping:</strong> Detected indicators of compromise (IOCs) and phishing tactics are mapped into structured severity summaries suitable for rapid escalation.</li>
+    </ol>
+
+    <h2>Key Technical Details</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Attribute</th><th>Detail</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Author</strong></td><td><a href="/about.html">Vishwak Pullepu</a> (Viswak Pullepu / Vishwak Naidu)</td></tr>
+          <tr><td><strong>Recognition</strong></td><td>5-Hour SIH Internal Hackathon Winner, CVR College of Engineering</td></tr>
+          <tr><td><strong>Core Stack</strong></td><td>React, Vite, Next.js/Python analysis concepts, Tailwind CSS</td></tr>
+          <tr><td><strong>Live URL</strong></td><td><a href="https://threatlens-gen.vercel.app/" target="_blank" rel="noopener noreferrer">https://threatlens-gen.vercel.app/</a></td></tr>
+          <tr><td><strong>Repository</strong></td><td><a href="https://github.com/viswakpullepu/threatlens" target="_blank" rel="noopener noreferrer">https://github.com/viswakpullepu/threatlens</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Related Builds by Vishwak Pullepu</h2>
+    <p>
+      Explore the multi-agent follow-up architecture in <a href="/projects/mailjury.html">MailJury</a>, deception engineering traps on <a href="https://canarytoken.vercel.app/" target="_blank" rel="noopener noreferrer">Canarytoken Generator</a>, or return to the <a href="/">official Vishwak Pullepu portfolio</a>.
+    </p>
+  </main>
+
+  <footer class="page-footer">
+    <div class="page-footer-inner">
+      <span>&copy; 2026 Vishwak Pullepu (Vishwak Naidu)</span>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/resume.html">Resume</a>
+        <a href="/projects/shinforthewin.html">ShinForTheWin</a>
+        <a href="/projects/mailjury.html">MailJury</a>
+        <a href="/projects/fileverze.html">FileVerze</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
